@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Sportify | Feed</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+  <div class="topbar py-2 text-center">Free delivery on selected orders • New launch available now</div>
+  <header class="sticky-top border-bottom">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container py-2">
+        <a class="navbar-brand fw-black fs-3" href="index.html">SPORTIFY</a>
+        <button class="navbar-toggler" data-bs-target="#mainNav" data-bs-toggle="collapse" type="button"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">New &amp; Featured</a></li>
+            <li class="nav-item"><a class="nav-link" href="men.html">Men</a></li>
+            <li class="nav-item"><a class="nav-link" href="women.html">Women</a></li>
+            <li class="nav-item dropdown">
+              <a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button">Feed</a>
+              <ul class="dropdown-menu custom-dropdown">
+                <li><a class="dropdown-item" href="feed.html">Product Feed</a></li>
+                <li><a class="dropdown-item" href="instock.html">In Stock</a></li>
+                <li><a class="dropdown-item" href="upcoming.html">Upcoming</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="overview.html">Overview</a></li>
+            <li class="nav-item"><a class="nav-link" href="payment.html">Payment</a></li>
+            <li class="nav-item"><a class="nav-link" href="contribution.html">Contribution</a></li>
+            <li class="nav-item"><a class="nav-link" href="help.html">Help</a></li>
+          </ul>
+          <div class="d-flex align-items-center gap-2 flex-wrap">
+            <input class="search-pill" id="siteSearch" placeholder="Search"/>
+            <a aria-label="Login" class="icon-btn" href="login.html"><i class="fa-regular fa-user"></i></a>
+            <a aria-label="Cart" class="icon-btn position-relative" href="cart.html">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill text-bg-dark" id="cartCount">0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="container py-5">
+    <section class="page-head text-center">
+      <p class="label">Discovery</p>
+      <h1 class="fw-black section-title">Product Feed</h1>
+    </section>
+    <div class="row g-4" id="feedGrid">
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/runner.png" alt="Minimal Runner" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">New</span>
+            <h5 class="mt-2 fw-black">Minimal Runner</h5>
+            <p class="text-muted">Men's Running Shoe</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 8,999</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Minimal Runner', 8999, 'images/minimal-runner.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/street.png" alt="Sage Street Sneaker" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">Best Seller</span>
+            <h5 class="mt-2 fw-black">Sage Street Sneaker</h5>
+            <p class="text-muted">Men's Lifestyle Shoe</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 7,499</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Sage Street Sneaker', 7499, 'images/sage-street-sneaker.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/hoodie.png" alt="Oat Training Hoodie" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">Comfort</span>
+            <h5 class="mt-2 fw-black">Oat Training Hoodie</h5>
+            <p class="text-muted">Men's Clothing</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 3,999</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Oat Training Hoodie', 3999, 'images/oat-training-hoodie.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/tee.png" alt="Avocado Motion Tee" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">Lightweight</span>
+            <h5 class="mt-2 fw-black">Avocado Motion Tee</h5>
+            <p class="text-muted">Men's Training Top</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 1,799</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Avocado Motion Tee', 1799, 'images/avocado-motion-tee.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/track pant.png" alt="Everyday Track Pant" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">Everyday</span>
+            <h5 class="mt-2 fw-black">Everyday Track Pant</h5>
+            <p class="text-muted">Men's Pants</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 2,999</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Everyday Track Pant', 2999, 'images/everyday-track-pant.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/sage-glide.png" alt="Classic Court" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">Classic</span>
+            <h5 class="mt-2 fw-black">Classic Court</h5>
+            <p class="text-muted">Men's Sneaker</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 6,599</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Classic Court', 6599, 'images/classic-court.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/blush.png" alt="Blush Flex" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">New</span>
+            <h5 class="mt-2 fw-black">Blush Flex</h5>
+            <p class="text-muted">Women's Training Shoe</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 7,999</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Blush Flex', 7999, 'images/blush-flex.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/runner.png" alt="Coconut Cloud Run" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">Soft Ride</span>
+            <h5 class="mt-2 fw-black">Coconut Cloud Run</h5>
+            <p class="text-muted">Women's Running Shoe</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 8,499</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Coconut Cloud Run', 8499, 'images/coconut-cloud-run.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/legging.png" alt="Soft Fit Leggings" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">Yoga</span>
+            <h5 class="mt-2 fw-black">Soft Fit Leggings</h5>
+            <p class="text-muted">Women's Clothing</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 2,999</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Soft Fit Leggings', 2999, 'images/soft-fit-leggings.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/crop tee.png" alt="Peach Crop Tee" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">Minimal</span>
+            <h5 class="mt-2 fw-black">Peach Crop Tee</h5>
+            <p class="text-muted">Women's Top</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 1,899</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Peach Crop Tee', 1899, 'images/peach-crop-tee.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/runner.png" alt="Studio Jacket" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">Layering</span>
+            <h5 class="mt-2 fw-black">Studio Jacket</h5>
+            <p class="text-muted">Women's Jacket</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 4,499</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Studio Jacket', 4499, 'images/studio-jacket.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <article class="product-card">
+          <img src="images/walk.png" alt="Daily Walk" style="width:100%;height:220px;object-fit:cover;display:block;">
+          <div class="card-body">
+            <span class="product-chip">Daily</span>
+            <h5 class="mt-2 fw-black">Daily Walk</h5>
+            <p class="text-muted">Women's Sneaker</p>
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="price">BTN 5,999</span>
+              <button class="btn btn-dark btn-sm" onclick="addToCart('Daily Walk', 5999, 'images/daily-walk.jpg')"><i class="fa-solid fa-bag-shopping me-1"></i>Add</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <footer class="footer py-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <h3 class="fw-black">SPORTIFY</h3>
+          <p class="text-white-50">Modern sportswear and footwear ecommerce website designed for clean browsing, simple checkout and responsive shopping.</p>
+          <div class="social">
+            <a aria-label="Facebook" href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a aria-label="Instagram" href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a aria-label="Twitter" href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a aria-label="YouTube" href="#"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-2"><h6>Find a Store</h6><a href="men.html">Men</a><a href="instock.html">In Stock</a><a href="upcoming.html">Upcoming</a><a href="help.html">Help</a></div>
+        <div class="col-6 col-md-2"><h6>Get Help</h6><a href="cart.html">Cart</a><a href="payment.html">Payment</a><a href="overview.html">Order Status</a><a href="help.html">Returns</a></div>
+        <div class="col-6 col-md-2"><h6>About Us</h6><a href="index.html">Home</a><a href="login.html">Login</a><a href="signup.html">Join Us</a><a href="help.html">Contact</a></div>
+        <div class="col-6 col-md-2"><h6>Legal</h6><a href="#">Terms</a><a href="#">Privacy</a><a href="#">Accessibility</a></div>
+      </div>
+      <hr class="border-secondary my-4"/>
+      <div class="d-flex flex-wrap justify-content-between text-white-50 small">
+        <span><i class="fa-solid fa-location-dot me-2"></i>Bhutan</span>
+        <span>© 2026 Sportify. Student project.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
